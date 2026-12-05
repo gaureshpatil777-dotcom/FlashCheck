@@ -1,0 +1,20 @@
+{
+  "name": "smart-attendance-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Smart Attendance Management System with rotating QR codes, Socket.IO real-time sync, and CSV persistence",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "server:dev": "npm --prefix server run dev",
+    "client:dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "node server/scripts/initializeDemoData.js",
+    "seed:reset": "node server/scripts/resetDemoData.js",
+    "test": "node --test server/tests/*.test.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
